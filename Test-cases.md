@@ -1,3 +1,5 @@
 1. Invalid e-mail format : entering an e-mail without '@' or an invalid domain, to check if the system prevents user creation and display a proper error message. 
 2. Using the temporary password, after the expiration date: entering the temporary password on the field, should do a error message or resend the e-mail. 
-3. Duplicate email check : With the same email created for an user, we attempt to create another user with the same email. The software should display an error, preventing duplicate registrations. 
+3. Duplicate email check : With the same e-mail created for an user, we attempt to create another user with the same email. The software should display an error, preventing duplicate registrations. 
+4. Valid user creation: Enter a valid e-mail, first and last name within the character limits and click on 'Save'. Verify that the user is created and the e-mail is sent with credentials, and the home displays the correct details.
+5. Field lenght validation: Entering a value below and above the limits for all fields, and ensure that the error appears for invalid lenght. 
